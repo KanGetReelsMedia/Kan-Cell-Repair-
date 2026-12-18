@@ -9,272 +9,133 @@
 <meta property="og:title" content="Kan Cell Repair | We Kan Fix It!" />
 <meta property="og:description" content="Cracked screen, weak battery, charging problems, or a phone that's just not acting right? Message Kan Cell Repair for a quote." />
 <meta property="og:type" content="website" />
-
-<!--
-  KAN CELL REPAIR - GitHub Pages index.html
-  TO FINISH SETUP, SEARCH FOR AND REPLACE:
-  1. ADD-YOUR-PHONE-NUMBER
-  2. ADD-YOUR-FACEBOOK-PAGE-LINK
-  3. ADD-YOUR-HOURS
-  Everything else works as one single file. No other files needed.
--->
-
 <style>
-  :root{
-    --navy:#07111f;
-    --navy2:#0b1b30;
-    --card:#0e223c;
-    --blue:#00aeef;
-    --cyan:#00e5ff;
-    --orange:#ff6b1a;
-    --yellow:#ffc400;
-    --white:#ffffff;
-    --muted:#c7d6e8;
-    --line:rgba(255,255,255,.14);
-    --radius:22px;
-  }
+  :root{--navy:#07111f;--navy2:#0b1b30;--card:#0e223c;--blue:#00aeef;--cyan:#00e5ff;--orange:#ff6b1a;--yellow:#ffc400;--white:#ffffff;--muted:#c7d6e8;--line:rgba(255,255,255,.14);--radius:22px}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{
-    margin:0;
-    font-family:Arial, Helvetica, sans-serif;
-    background:
-      radial-gradient(circle at 15% 0%, rgba(0,174,239,.28), transparent 34rem),
-      radial-gradient(circle at 90% 12%, rgba(255,107,26,.22), transparent 30rem),
-      linear-gradient(180deg,#07111f 0%,#08182c 55%,#050d18 100%);
-    color:var(--white);
-    line-height:1.55;
-  }
+  html,body{overflow-x:hidden}
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 15% 0%,rgba(0,174,239,.28),transparent 34rem),radial-gradient(circle at 90% 12%,rgba(255,107,26,.22),transparent 30rem),linear-gradient(180deg,#07111f 0%,#08182c 55%,#050d18 100%);color:var(--white);line-height:1.55}
   a{color:inherit;text-decoration:none}
+  img,svg{max-width:100%}
   .wrap{width:min(1120px,92%);margin:0 auto}
-
-  /* Header */
-  header{
-    position:sticky;top:0;z-index:50;
-    background:rgba(7,17,31,.92);
-    backdrop-filter:blur(14px);
-    border-bottom:1px solid var(--line);
-  }
+  header{position:sticky;top:0;z-index:50;background:rgba(7,17,31,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
   .brand{display:flex;align-items:center;gap:12px;min-width:0}
-  .logo{
-    width:58px;height:58px;flex:0 0 58px;border-radius:50%;
-    display:grid;place-items:center;text-align:center;
-    background:conic-gradient(from 210deg,var(--blue),var(--cyan),var(--yellow),var(--orange),var(--blue));
-    padding:4px;
-  }
-  .logo-inner{
-    width:100%;height:100%;border-radius:50%;background:var(--navy);
-    display:grid;place-items:center;line-height:.95;
-    font-weight:900;letter-spacing:.5px;font-size:15px;
-  }
+  .logo{width:58px;height:58px;flex:0 0 58px;border-radius:50%;display:grid;place-items:center;text-align:center;background:conic-gradient(from 210deg,var(--blue),var(--cyan),var(--yellow),var(--orange),var(--blue));padding:4px}
+  .logo-inner{width:100%;height:100%;border-radius:50%;background:var(--navy);display:grid;place-items:center;line-height:.95;font-weight:900;letter-spacing:.5px;font-size:15px}
   .logo-inner small{display:block;font-size:8px;letter-spacing:1.6px;color:var(--yellow);margin-top:3px}
   .brand-name{font-size:22px;font-weight:900;line-height:1;white-space:nowrap}
   .brand-name span{color:var(--blue)}
   .brand-name em{font-style:normal;color:var(--orange)}
   .tagline{font-size:12px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--yellow);margin-top:4px}
   nav{display:flex;gap:22px;font-weight:700;font-size:15px}
-  nav a{opacity:.92}
-  nav a:hover{color:var(--cyan)}
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    padding:14px 22px;border-radius:999px;border:0;cursor:pointer;
-    font-weight:900;font-size:16px;text-align:center;
-    transition:transform .15s ease, filter .15s ease;
-  }
+  nav a{opacity:.92} nav a:hover{color:var(--cyan)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;min-height:52px;border-radius:999px;border:0;cursor:pointer;font-weight:900;font-size:16px;text-align:center;transition:transform .15s ease,filter .15s ease}
   .btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
   .btn-primary{background:linear-gradient(90deg,var(--orange),#ff9a1a);color:#161000;box-shadow:0 12px 30px rgba(255,107,26,.35)}
   .btn-blue{background:linear-gradient(90deg,var(--blue),var(--cyan));color:#001826;box-shadow:0 12px 30px rgba(0,174,239,.30)}
   .btn-ghost{background:rgba(255,255,255,.08);color:var(--white);border:1px solid var(--line)}
-  .nav .btn{padding:11px 18px;font-size:14px}
-
-  /* Hero */
+  .nav .btn{padding:11px 18px;font-size:14px;min-height:auto}
   .hero{padding:64px 0 52px}
   .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
-  .badge{
-    display:inline-block;padding:8px 14px;border-radius:999px;
-    background:rgba(0,229,255,.12);border:1px solid rgba(0,229,255,.35);
-    color:#aef4ff;font-weight:800;font-size:13px;letter-spacing:.4px;
-  }
+  .badge{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(0,229,255,.12);border:1px solid rgba(0,229,255,.35);color:#aef4ff;font-weight:800;font-size:13px}
   h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:20px 0 18px;letter-spacing:-1.5px}
-  h1 .blue{color:var(--blue)}
-  h1 .orange{color:var(--orange)}
-  h1 .yellow{color:var(--yellow)}
+  h1 .blue{color:var(--blue)} h1 .orange{color:var(--orange)} h1 .yellow{color:var(--yellow)}
   .hero p{font-size:20px;color:var(--muted);max-width:620px;margin:0 0 28px}
   .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
   .trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-  .trust span{
-    padding:9px 13px;border-radius:999px;background:rgba(255,255,255,.07);
-    border:1px solid var(--line);font-size:14px;font-weight:700;
-  }
+  .trust span{padding:9px 13px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line);font-size:14px;font-weight:700}
   .trust b{color:var(--yellow)}
-
-  /* Phone visual */
   .phone-stage{position:relative;display:grid;place-items:center;min-height:520px}
   .glow{position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(0,174,239,.45),transparent 68%)}
-  .phone{
-    position:relative;width:min(285px,78vw);aspect-ratio:9/19;border-radius:42px;
-    background:#02070d;border:3px solid rgba(255,255,255,.28);
-    box-shadow:0 35px 80px rgba(0,0,0,.55), inset 0 0 0 8px #0a1626;
-    overflow:hidden;transform:rotate(4deg);
-  }
-  .screen{
-    position:absolute;inset:14px;border-radius:32px;overflow:hidden;
-    background:linear-gradient(160deg,#00aeef 0%,#0057ff 42%,#07111f 100%);
-    padding:34px 22px;text-align:center;
-  }
+  .phone{position:relative;width:min(285px,78vw);aspect-ratio:9/19;border-radius:42px;background:#02070d;border:3px solid rgba(255,255,255,.28);box-shadow:0 35px 80px rgba(0,0,0,.55),inset 0 0 0 8px #0a1626;overflow:hidden;transform:rotate(4deg)}
+  .screen{position:absolute;inset:14px;border-radius:32px;overflow:hidden;background:linear-gradient(160deg,#00aeef 0%,#0057ff 42%,#07111f 100%);padding:34px 22px;text-align:center}
   .notch{width:92px;height:22px;background:#02070d;border-radius:999px;margin:0 auto 34px}
-  .screen .mini-logo{
-    width:92px;height:92px;margin:0 auto 18px;border-radius:50%;
-    display:grid;place-items:center;background:var(--navy);
-    border:5px solid var(--yellow);font-weight:900;font-size:24px;line-height:.95;
-  }
+  .screen .mini-logo{width:92px;height:92px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:var(--navy);border:5px solid var(--yellow);font-weight:900;font-size:24px;line-height:.95}
   .screen .mini-logo small{display:block;font-size:9px;letter-spacing:2px;color:var(--yellow);margin-top:4px}
   .screen h2{font-size:30px;line-height:1.05;margin:0 0 10px}
   .screen p{color:#dff6ff;font-size:15px;margin:0}
   .crack{position:absolute;inset:0;opacity:.55;pointer-events:none}
-  .float-card{
-    position:absolute;z-index:2;background:rgba(255,255,255,.96);color:#0b1b30;
-    border-radius:16px;padding:12px 15px;font-weight:900;box-shadow:0 18px 40px rgba(0,0,0,.35);
-    font-size:15px;
-  }
+  .float-card{position:absolute;z-index:2;background:rgba(255,255,255,.96);color:#0b1b30;border-radius:16px;padding:12px 15px;font-weight:900;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:15px}
   .float-card small{display:block;color:#52657c;font-weight:700}
-  .fc1{left:0;top:78px;transform:rotate(-5deg)}
-  .fc2{right:0;top:190px;transform:rotate(4deg)}
-  .fc3{left:8px;bottom:58px;transform:rotate(3deg)}
-
-  /* Sections */
+  .fc1{left:0;top:78px;transform:rotate(-5deg)} .fc2{right:0;top:190px;transform:rotate(4deg)} .fc3{left:8px;bottom:58px;transform:rotate(3deg)}
   section{padding:58px 0}
   .section-head{max-width:720px;margin-bottom:30px}
   .kicker{color:var(--yellow);font-weight:900;letter-spacing:2px;text-transform:uppercase;font-size:13px}
   h2.title{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:10px 0 12px;letter-spacing:-.8px}
   .section-head p{color:var(--muted);font-size:18px;margin:0}
-
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .card{
-    background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.045));
-    border:1px solid var(--line);border-radius:var(--radius);padding:26px;
-  }
-  .icon{
-    width:54px;height:54px;border-radius:16px;display:grid;place-items:center;
-    font-size:27px;margin-bottom:16px;background:rgba(0,174,239,.16);
-  }
-  .card:nth-child(2) .icon{background:rgba(255,196,0,.16)}
-  .card:nth-child(3) .icon{background:rgba(255,107,26,.16)}
-  .card h3{margin:0 0 8px;font-size:21px}
-  .card p{margin:0;color:var(--muted)}
+  .card{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.045));border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:27px;margin-bottom:16px;background:rgba(0,174,239,.16)}
+  .card:nth-child(2) .icon{background:rgba(255,196,0,.16)} .card:nth-child(3) .icon{background:rgba(255,107,26,.16)}
+  .card h3{margin:0 0 8px;font-size:21px} .card p{margin:0;color:var(--muted)}
   .card a{display:inline-block;margin-top:16px;font-weight:900;color:var(--cyan)}
-
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
   .step{background:var(--white);color:#0b1b30;border-radius:var(--radius);padding:28px;position:relative;overflow:hidden}
-  .step::before{
-    counter-increment:step;content:counter(step);
-    position:absolute;right:16px;top:2px;font-size:76px;font-weight:900;color:rgba(0,87,255,.10);
-  }
-  .step h3{margin:0 0 8px;font-size:22px}
-  .step p{margin:0;color:#43576f}
-
-  /* Quote builder */
-  .quote-box{
-    display:grid;grid-template-columns:1fr .9fr;gap:0;overflow:hidden;
-    border-radius:28px;border:1px solid var(--line);
-    background:linear-gradient(135deg,rgba(0,174,239,.18),rgba(255,107,26,.14));
-  }
+  .step::before{counter-increment:step;content:counter(step);position:absolute;right:16px;top:2px;font-size:76px;font-weight:900;color:rgba(0,87,255,.10)}
+  .step h3{margin:0 0 8px;font-size:22px} .step p{margin:0;color:#43576f}
+  .quote-box{display:grid;grid-template-columns:1fr .9fr;overflow:hidden;border-radius:28px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(0,174,239,.18),rgba(255,107,26,.14))}
   .quote-form,.quote-preview{padding:34px}
   .quote-preview{background:rgba(3,10,20,.55);border-left:1px solid var(--line)}
-  label{display:block;font-weight:900;margin:18px 0 7px}
-  label:first-child{margin-top:0}
-  input,select,textarea{
-    width:100%;padding:15px 16px;border-radius:14px;border:1px solid var(--line);
-    background:rgba(255,255,255,.96);color:#0b1b30;font:inherit;font-size:16px;
-  }
-  textarea{min-height:104px;resize:vertical}
-  #quoteText{min-height:190px;background:#fff}
+  label{display:block;font-weight:900;margin:18px 0 7px} label:first-child{margin-top:0}
+  input,select,textarea{width:100%;padding:15px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.96);color:#0b1b30;font:inherit;font-size:16px}
+  textarea{min-height:104px;resize:vertical} #quoteText{min-height:210px;background:#fff}
   .quote-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
   .note{color:var(--muted);font-size:14px;margin-top:14px}
-
   .split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
   .checklist{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
   .checklist li{display:flex;gap:12px;color:var(--muted);font-size:17px}
-  .check{
-    flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
-    background:var(--yellow);color:#201600;font-weight:900;
-  }
-  .big-card{
-    border-radius:28px;padding:36px;text-align:center;
-    background:linear-gradient(145deg,var(--blue),#0057ff 55%,var(--orange));
-    box-shadow:0 28px 60px rgba(0,87,255,.28);
-  }
-  .big-card .logo{width:112px;height:112px;margin:0 auto 18px}
-  .big-card .logo-inner{font-size:28px}
-  .big-card .logo-inner small{font-size:11px}
-  .big-card h3{font-size:34px;margin:0 0 8px;line-height:1.05}
-  .big-card p{margin:0;color:#eaf7ff;font-size:18px}
-
-  details{
-    background:rgba(255,255,255,.07);border:1px solid var(--line);
-    border-radius:16px;padding:20px 22px;margin-bottom:12px;
-  }
+  .check{flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--yellow);color:#201600;font-weight:900}
+  .big-card{border-radius:28px;padding:36px;text-align:center;background:linear-gradient(145deg,var(--blue),#0057ff 55%,var(--orange));box-shadow:0 28px 60px rgba(0,87,255,.28)}
+  .big-card .logo{width:112px;height:112px;margin:0 auto 18px;flex:none}
+  .big-card .logo-inner{font-size:28px} .big-card .logo-inner small{font-size:11px}
+  .big-card h3{font-size:34px;margin:0 0 8px;line-height:1.05} .big-card p{margin:0;color:#eaf7ff;font-size:18px}
+  details{background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:12px}
   summary{cursor:pointer;font-weight:900;font-size:18px}
   details p{color:var(--muted);margin:12px 0 0}
-
-  .cta{
-    text-align:center;border-radius:30px;padding:48px 26px;
-    background:linear-gradient(90deg,rgba(255,107,26,.24),rgba(0,174,239,.24));
-    border:1px solid var(--line);
-  }
+  .cta{text-align:center;border-radius:30px;padding:48px 26px;background:linear-gradient(90deg,rgba(255,107,26,.24),rgba(0,174,239,.24));border:1px solid var(--line)}
   .cta h2{font-size:clamp(34px,6vw,58px);line-height:1;margin:0 0 14px}
   .cta p{color:var(--muted);font-size:19px;max-width:680px;margin:0 auto 26px}
-
   footer{padding:34px 0 110px;color:#91a8c2;border-top:1px solid var(--line)}
   .footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
   footer b{color:var(--white)}
-
-  .mobile-bar{
-    display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;
-    background:rgba(7,17,31,.96);border:1px solid var(--line);border-radius:999px;
-    padding:8px;box-shadow:0 20px 50px rgba(0,0,0,.45);
-  }
+  .mobile-bar{display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;background:rgba(7,17,31,.96);border:1px solid var(--line);border-radius:999px;padding:8px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
   .mobile-bar a{flex:1;text-align:center;padding:12px 8px;border-radius:999px;font-weight:900;font-size:14px}
   .mobile-bar a:first-child{background:linear-gradient(90deg,var(--orange),#ff9a1a);color:#161000}
-
   @media (max-width:860px){
-    nav{display:none}
-    .hero{padding-top:42px}
+    nav{display:none} .hero{padding-top:42px}
     .hero-grid,.quote-box,.split{grid-template-columns:1fr}
     .grid,.steps{grid-template-columns:1fr}
     .phone-stage{min-height:500px}
     .quote-preview{border-left:0;border-top:1px solid var(--line)}
-    .mobile-bar{display:flex}
-    .brand-name{font-size:19px}
-    .nav .btn{display:none}
+    .mobile-bar{display:flex} .brand-name{font-size:19px} .nav .btn{display:none}
+  }
+  @media (max-width:560px){
+    .wrap{width:94%} .hero{padding:34px 0 40px} .hero p{font-size:18px}
+    .hero-actions .btn,.quote-actions .btn{width:100%}
+    .phone-stage{min-height:460px;margin-top:10px}
+    .float-card{font-size:13px;padding:9px 11px;max-width:42vw}
+    .fc1{left:0;top:36px} .fc2{right:0;top:150px} .fc3{left:0;bottom:36px}
+    .quote-form,.quote-preview{padding:24px 18px}
+    .card,.step{padding:22px} section{padding:42px 0} footer{padding-bottom:120px}
   }
 </style>
 </head>
-
 <body>
-
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="Kan Cell Repair home">
       <span class="logo"><span class="logo-inner">KAN<small>CELL REPAIR</small></span></span>
-      <span>
-        <span class="brand-name">Kan <span>Cell</span> <em>Repair</em></span>
-        <span class="tagline" style="display:block">We Kan Fix It!</span>
-      </span>
+      <span><span class="brand-name">Kan <span>Cell</span> <em>Repair</em></span><span class="tagline" style="display:block">We Kan Fix It!</span></span>
     </a>
     <nav aria-label="Main navigation">
-      <a href="#services">Services</a>
-      <a href="#how">How It Works</a>
-      <a href="#quote">Get a Quote</a>
-      <a href="#faq">FAQ</a>
+      <a href="#services">Services</a><a href="#how">How It Works</a><a href="#quote">Get a Quote</a><a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn-primary" href="#quote">Message for a Quote</a>
   </div>
 </header>
 
 <main id="top">
-
   <div class="wrap hero">
     <div class="hero-grid">
       <div>
@@ -291,308 +152,161 @@
           <span><b>&#10003;</b> Local &amp; friendly</span>
         </div>
       </div>
-
       <div class="phone-stage" aria-hidden="true">
         <div class="glow"></div>
         <div class="float-card fc1">Screen Repair<small>Cracked or black screen</small></div>
         <div class="float-card fc2">Battery Replacement<small>Drains too fast?</small></div>
-        <div class="float-card fc3">Charging Problems<small>Won't plug in or charge</small></div>
-        <div class="phone">
-          <div class="screen">
-            <div class="notch"></div>
-            <div class="mini-logo"><span>KAN<small>CELL REPAIR</small></span></div>
-            <h2>We Kan<br>Fix It!</h2>
-            <p>Message us your phone model<br>and the problem.</p>
-            <svg class="crack" viewBox="0 0 300 600" preserveAspectRatio="none">
-              <path d="M245 40 L190 150 L225 230 L150 360 L175 500" fill="none" stroke="white" stroke-width="2"/>
-              <path d="M190 150 L95 120 M225 230 L285 205 M150 360 L55 405 M175 500 L255 555" fill="none" stroke="white" stroke-width="1.5"/>
-            </svg>
-          </div>
+        <div class="float-card fc3">Charging Problems<small>Won[STRIPPED 858 bytes]s wrong with your phone?</h2>
+      <p>Not sure what part you need? That's okay. Describe what it's doing and we'll help narrow it down before you spend money on the wrong repair.</p>
+    </div>
+    <div class="grid">
+      <article class="card"><div class="icon">&#128241;</div><h3>Screen Replacement</h3><p>Cracked glass, lines on the display, black screen, or touch not responding.</p><a href="#quote" data-issue="Cracked / broken screen">Quote this repair &rarr;</a></article>
+      <article class="card"><div class="icon">&#128267;</div><h3>Battery Replacement</h3><p>Battery drains fast, phone shuts off early, swollen battery, or won't hold a charge.</p><a href="#quote" data-issue="Battery drains fast / won't hold charge">Quote this repair &rarr;</a></article>
+      <article class="card"><div class="icon">&#128268;</div><h3>Charging Port</h3><p>Loose cable, charges only at an angle, dirty port, or phone won't charge at all.</p><a href="#quote" data-issue="Won't charge / charging port problem">Quote this repair &rarr;</a></article>
+      <article class="card"><div class="icon">&#128247;</div><h3>Camera Repair</h3><p>Blurry photos, cracked camera lens, black camera screen, or camera won't focus.</p><a href="#quote" data-issue="Camera problem">Quote this repair &rarr;</a></article>
+      <article class="card"><div class="icon">&#128266;</div><h3>Speaker &amp; Mic</h3><p>Can't hear calls, people can't hear you, muffled sound, or speaker crackling.</p><a href="#quote" data-issue="Speaker / microphone problem">Quote this repair &rarr;</a></article>
+      <article class="card"><div class="icon">&#128295;</div><h3>Won't Turn On</h3><p>Dead phone, stuck on logo, water exposure, buttons not working, or mystery problems.</p><a href="#quote" data-issue="Won't turn on / not sure what's wrong">Quote this repair &rarr;</a></article>
+    </div>
+  </div></section>
+
+  <section id="how"><div class="wrap">
+    <div class="section-head"><div class="kicker">Simple Process</div><h2 class="title">How it works</h2><p>No guessing and no surprise repair. Start with a message.</p></div>
+    <div class="steps">
+      <article class="step"><h3>Tell us the phone</h3><p>Send the brand and model, like iPhone 12, Galaxy S22, or Moto G, plus what it's doing wrong.</p></article>
+      <article class="step"><h3>Get your quote</h3><p>We'll check the part and let you know the repair options and price before any work starts.</p></article>
+      <article class="step"><h3>Drop off &amp; pick up</h3><p>Arrange a drop-off time, we'll repair it, then message you when it's ready to pick up.</p></article>
+    </div>
+  </div></section>
+
+  <section id="quote"><div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Fast Quote</div>
+      <h2 class="title">Build your repair message</h2>
+      <p>Fill this out and it writes the message for you. Then tap Email This Quote and it will open your email ready to send.</p>
+    </div>
+    <div class="quote-box">
+      <form class="quote-form" id="quoteForm">
+        <label for="name">Your name</label>
+        <input id="name" type="text" placeholder="Example: Jordan" autocomplete="name" />
+        <label for="contact">Best phone or email to reply to</label>
+        <input id="contact" type="text" placeholder="Example: 815-555-0100 or you@email.com" autocomplete="email" inputmode="email" />
+        <label for="device">Phone brand &amp; model</label>
+        <input id="device" type="text" placeholder="Example: iPhone 12, Galaxy A14, Moto G Power" />
+        <label for="issue">What's the problem?</label>
+        <select id="issue">
+          <option>Cracked / broken screen</option>
+          <option>Battery drains fast / won't hold charge</option>
+          <option>Won't charge / charging port problem</option>
+          <option>Camera problem</option>
+          <option>Speaker / microphone problem</option>
+          <option>Buttons not working</option>
+          <option>Water damage</option>
+          <option>Won't turn on / not sure what's wrong</option>
+          <option>Something else</option>
+        </select>
+        <label for="details">Anything else we should know?</label>
+        <textarea id="details" placeholder="Example: Dropped it yesterday. Screen still lights up but touch only works on the top half."></textarea>
+      </form>
+      <div class="quote-preview">
+        <label for="quoteText">Your message</label>
+        <textarea id="quoteText" readonly></textarea>
+        <div class="quote-actions">
+          <a class="btn btn-primary" id="emailBtn" href="mailto:fearlessmedia4u@gmail.com">Email This Quote</a>
+          <button class="btn btn-blue" id="copyBtn" type="button">Copy Message</button>
+          <a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61596279222968&sk=directory_basic_info" target="_blank" rel="noopener">Facebook Page</a>
         </div>
+        <p class="note" id="copyNote">Tip: Adding your exact model helps us quote the right part the first time. Don't know the model? Tell us what you do know.</p>
       </div>
     </div>
-  </div>
+  </div></section>
 
-  <section id="services">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Repair Services</div>
-        <h2 class="title">What's wrong with your phone?</h2>
-        <p>Not sure what part you need? That's okay. Describe what it's doing and we'll help narrow it down before you spend money on the wrong repair.</p>
-      </div>
+  <section><div class="wrap split">
+    <div>
+      <div class="kicker">Why Kan Cell Repair?</div>
+      <h2 class="title">A repair shop that talks like a person.</h2>
+      <p style="color:var(--muted);font-size:18px;margin:0">You shouldn't need a new phone just because one part went bad. We'll explain what we found, what your options are, and what makes sense for your phone and your budget.</p>
+      <ul class="checklist">
+        <li><span class="check">&#10003;</span><span><b style="color:#fff">Quote before repair</b> so you can decide before work begins.</span></li>
+        <li><span class="check">&#10003;</span><span><b style="color:#fff">Diagnosis help</b> when you're not sure if it's the screen, battery, port, or something else.</span></li>
+        <li><span class="check">&#10003;</span><span><b style="color:#fff">Local service</b> for the Kankakee and Bourbonnais area.</span></li>
+        <li><span class="check">&#10003;</span><span><b style="color:#fff">Straight answers</b> if a repair isn't worth it on an older phone.</span></li>
+      </ul>
+    </div>
+    <div class="big-card">
+      <div class="logo"><span class="logo-inner">KAN<small>CELL REPAIR</small></span></div>
+      <h3>Cracked screen?<br>Bad battery?<br>Phone won't charge?</h3>
+      <p>Message us for a repair quote.<br><b>We Kan Fix It!</b></p>
+    </div>
+  </div></section>
 
-      <div class="grid">
-        <article class="card">
-          <div class="icon">&#128241;</div>
-          <h3>Screen Replacement</h3>
-          <p>Cracked glass, lines on the display, black screen, or touch not responding.</p>
-          <a href="#quote" data-issue="Cracked / broken screen">Quote this repair &rarr;</a>
-        </article>
-        <article class="card">
-          <div class="icon">&#128267;</div>
-          <h3>Battery Replacement</h3>
-          <p>Battery drains fast, phone shuts off early, swollen battery, or won't hold a charge.</p>
-          <a href="#quote" data-issue="Battery drains fast / won't hold charge">Quote this repair &rarr;</a>
-        </article>
-        <article class="card">
-          <div class="icon">&#128268;</div>
-          <h3>Charging Port</h3>
-          <p>Loose cable, charges only at an angle, dirty port, or phone won't charge at all.</p>
-          <a href="#quote" data-issue="Won't charge / charging port problem">Quote this repair &rarr;</a>
-        </article>
-        <article class="card">
-          <div class="icon">&#128247;</div>
-          <h3>Camera Repair</h3>
-          <p>Blurry photos, cracked camera lens, black camera screen, or camera won't focus.</p>
-          <a href="#quote" data-issue="Camera problem">Quote this repair &rarr;</a>
-        </article>
-        <article class="card">
-          <div class="icon">&#128266;</div>
-          <h3>Speaker &amp; Mic</h3>
-          <p>Can't hear calls, people can't hear you, muffled sound, or speaker crackling.</p>
-          <a href="#quote" data-issue="Speaker / microphone problem">Quote this repair &rarr;</a>
-        </article>
-        <article class="card">
-          <div class="icon">&#128295;</div>
-          <h3>Won't Turn On</h3>
-          <p>Dead phone, stuck on logo, water exposure, buttons not working, or mystery problems.</p>
-          <a href="#quote" data-issue="Won't turn on / not sure what's wrong">Quote this repair &rarr;</a>
-        </article>
+  <section id="faq"><div class="wrap">
+    <div class="section-head"><div class="kicker">Questions</div><h2 class="title">Before you message us</h2></div>
+    <details><summary>How much will my repair cost?</summary><p>It depends on your exact model and the part it needs. Send the model and problem using the quote builder above and we'll give you a price before any repair starts.</p></details>
+    <details><summary>How long does a repair take?</summary><p>Common repairs can often be done quickly once the right part is in hand. Some models or parts may need to be ordered. We'll tell you the expected time when we quote it.</p></details>
+    <details><summary>I don't know my phone model. Can you still help?</summary><p>Yes. Tell us the brand if you know it, roughly how old it is, and what it's doing. A photo of the front and back can help identify it.</p></details>
+    <details><summary>My phone got wet. What should I do?</summary><p>Turn it off if you can, don't plug it in to charge, and message us as soon as possible. Charging a wet phone can make the damage worse.</p></details>
+    <details><summary>Where are you located and what are your hours?</summary><p>Serving the Kankakee / Bourbonnais area. Message first to arrange a drop-off time.</p></details>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="cta">
+      <h2>Ready to get your<br>phone working again?</h2>
+      <p>Send your model and the problem. We'll take it from there.</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a class="btn btn-primary" href="#quote">Build My Quote Message</a>
+        <a class="btn btn-ghost" href="tel:+18152952307">Call / Text: 815-295-2307</a>
       </div>
     </div>
-  </section>
-
-  <section id="how">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Simple Process</div>
-        <h2 class="title">How it works</h2>
-        <p>No guessing and no surprise repair. Start with a message.</p>
-      </div>
-      <div class="steps">
-        <article class="step">
-          <h3>Tell us the phone</h3>
-          <p>Send the brand and model, like iPhone 12, Galaxy S22, or Moto G, plus what it's doing wrong.</p>
-        </article>
-        <article class="step">
-          <h3>Get your quote</h3>
-          <p>We'll check the part and let you know the repair options and price before any work starts.</p>
-        </article>
-        <article class="step">
-          <h3>Drop off &amp; pick up</h3>
-          <p>Arrange a drop-off time, we'll repair it, then message you when it's ready to pick up.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="quote">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Fast Quote</div>
-        <h2 class="title">Build your repair message</h2>
-        <p>Fill this out and it writes the message for you. Then text it, copy it, or paste it into Facebook Messenger.</p>
-      </div>
-
-      <div class="quote-box">
-        <form class="quote-form" id="quoteForm">
-          <label for="name">Your name</label>
-          <input id="name" type="text" placeholder="Example: Jordan" autocomplete="name" />
-
-          <label for="device">Phone brand &amp; model</label>
-          <input id="device" type="text" placeholder="Example: iPhone 12, Galaxy A14, Moto G Power" />
-
-          <label for="issue">What's the problem?</label>
-          <select id="issue">
-            <option>Cracked / broken screen</option>
-            <option>Battery drains fast / won't hold charge</option>
-            <option>Won't charge / charging port problem</option>
-            <option>Camera problem</option>
-            <option>Speaker / microphone problem</option>
-            <option>Buttons not working</option>
-            <option>Water damage</option>
-            <option>Won't turn on / not sure what's wrong</option>
-            <option>Something else</option>
-          </select>
-
-          <label for="details">Anything else we should know?</label>
-          <textarea id="details" placeholder="Example: Dropped it yesterday. Screen still lights up but touch only works on the top half."></textarea>
-        </form>
-
-        <div class="quote-preview">
-          <label for="quoteText">Your message</label>
-          <textarea id="quoteText" readonly></textarea>
-          <div class="quote-actions">
-            <a class="btn btn-primary" id="textBtn" href="#quote">Text This Quote</a>
-            <button class="btn btn-blue" id="copyBtn" type="button">Copy Message</button>
-            <!-- REPLACE: ADD-YOUR-FACEBOOK-PAGE-LINK -->
-            <a class="btn btn-ghost" href="ADD-YOUR-FACEBOOK-PAGE-LINK" target="_blank" rel="noopener">Facebook Page</a>
-          </div>
-          <p class="note" id="copyNote">Tip: Adding your exact model helps us quote the right part the first time. Don't know the model? Tell us what you do know and send a photo of the phone if you can.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap split">
-      <div>
-        <div class="kicker">Why Kan Cell Repair?</div>
-        <h2 class="title">A repair shop that talks like a person.</h2>
-        <p style="color:var(--muted);font-size:18px;margin:0">You shouldn't need a new phone just because one part went bad. We'll explain what we found, what your options are, and what makes sense for your phone and your budget.</p>
-        <ul class="checklist">
-          <li><span class="check">&#10003;</span><span><b style="color:#fff">Quote before repair</b> so you can decide before work begins.</span></li>
-          <li><span class="check">&#10003;</span><span><b style="color:#fff">Diagnosis help</b> when you're not sure if it's the screen, battery, port, or something else.</span></li>
-          <li><span class="check">&#10003;</span><span><b style="color:#fff">Local service</b> for the Kankakee and Bourbonnais area.</span></li>
-          <li><span class="check">&#10003;</span><span><b style="color:#fff">Straight answers</b> if a repair isn't worth it on an older phone.</span></li>
-        </ul>
-      </div>
-      <div class="big-card">
-        <div class="logo"><span class="logo-inner">KAN<small>CELL REPAIR</small></span></div>
-        <h3>Cracked screen?<br>Bad battery?<br>Phone won't charge?</h3>
-        <p>Message us for a repair quote.<br><b>We Kan Fix It!</b></p>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Questions</div>
-        <h2 class="title">Before you message us</h2>
-      </div>
-
-      <details>
-        <summary>How much will my repair cost?</summary>
-        <p>It depends on your exact model and the part it needs. Send the model and problem using the quote builder above and we'll give you a price before any repair starts.</p>
-      </details>
-      <details>
-        <summary>How long does a repair take?</summary>
-        <p>Common repairs can often be done quickly once the right part is in hand. Some models or parts may need to be ordered. We'll tell you the expected time when we quote it.</p>
-      </details>
-      <details>
-        <summary>I don't know my phone model. Can you still help?</summary>
-        <p>Yes. Tell us the brand if you know it, roughly how old it is, and what it's doing. A photo of the front and back can help identify it.</p>
-      </details>
-      <details>
-        <summary>My phone got wet. What should I do?</summary>
-        <p>Turn it off if you can, don't plug it in to charge, and message us as soon as possible. Charging a wet phone can make the damage worse.</p>
-      </details>
-      <details>
-        <summary>Where are you located and what are your hours?</summary>
-        <!-- REPLACE: ADD-YOUR-HOURS -->
-        <p>Serving the Kankakee / Bourbonnais area. Hours: ADD-YOUR-HOURS. Message first to arrange a drop-off time.</p>
-      </details>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <div class="cta">
-        <h2>Ready to get your<br>phone working again?</h2>
-        <p>Send your model and the problem. We'll take it from there.</p>
-        <div class="hero-actions" style="justify-content:center">
-          <a class="btn btn-primary" href="#quote">Build My Quote Message</a>
-          <!-- REPLACE: ADD-YOUR-PHONE-NUMBER -->
-          <a class="btn btn-ghost" href="tel:ADD-YOUR-PHONE-NUMBER">Call / Text: ADD-YOUR-PHONE-NUMBER</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  </div></section>
 </main>
 
-<footer>
-  <div class="wrap footer-grid">
-    <div>
-      <b>Kan Cell Repair</b><br>
-      We Kan Fix It!
-    </div>
-    <div>
-      Kankakee / Bourbonnais Area<br>
-      Message for a repair quote
-    </div>
-    <div>
-      &copy; <span id="year"></span> Kan Cell Repair<br>
-      Screen &bull; Battery &bull; Charging &bull; More
-    </div>
-  </div>
-</footer>
+<footer><div class="wrap footer-grid">
+  <div><b>Kan Cell Repair</b><br>We Kan Fix It!</div>
+  <div>Kankakee / Bourbonnais Area<br>Message for a repair quote</div>
+  <div>&copy; <span id="year"></span> Kan Get Real Media Brands<br>Screen &bull; Battery &bull; Charging &bull; More</div>
+</div></footer>
 
 <div class="mobile-bar" aria-label="Quick actions">
-  <a href="#quote">Get a Quote</a>
-  <a href="#services">Services</a>
-  <a href="#faq">FAQ</a>
+  <a href="#quote">Get a Quote</a><a href="#services">Services</a><a href="#faq">FAQ</a>
 </div>
 
 <script>
-  // ===== EDIT THESE TWO LINES WHEN YOU HAVE THEM =====
-  const PHONE_SMS = "ADD-YOUR-PHONE-NUMBER"; // example: 18155550100
-  // ===================================================
-
-  const fields = ["name", "device", "issue", "details"].map(id => document.getElementById(id));
+  const EMAIL_TO = "fearlessmedia4u@gmail.com";
+  const fields = ["name","contact","device","issue","details"].map(id => document.getElementById(id));
   const quoteText = document.getElementById("quoteText");
-  const textBtn = document.getElementById("textBtn");
+  const emailBtn = document.getElementById("emailBtn");
   const copyBtn = document.getElementById("copyBtn");
   const copyNote = document.getElementById("copyNote");
 
-  function buildQuote() {
-    const [name, device, issue, details] = fields.map(f => f.value.trim());
+  function buildQuote(){
+    const [name,contact,device,issue,details] = fields.map(f => f.value.trim());
     const lines = [
-      "Hi Kan Cell Repair! I'd like a repair quote.",
-      "",
-      "Name: " + (name || "(not added)"),
+      "Hi Kan Cell Repair! I'd like a repair quote.","","Name: " + (name || "(not added)"),
+      "Reply to: " + (contact || "(not added)"),
       "Phone: " + (device || "(model not added yet)"),
       "Problem: " + issue
     ];
-    if (details) lines.push("Details: " + details);
-    lines.push("", "Can you let me know the price and how long it would take? Thanks!");
-
+    if(details) lines.push("Details: " + details);
+    lines.push("","Can you let me know the price and how long it would take? Thanks!");
     const message = lines.join("\n");
     quoteText.value = message;
-
-    if (/^\d{10,}$/.test(PHONE_SMS)) {
-      textBtn.href = "sms:+" + PHONE_SMS + "?&body=" + encodeURIComponent(message);
-      textBtn.textContent = "Text This Quote";
-    } else {
-      textBtn.href = "#quote";
-      textBtn.textContent = "Copy & Send This Quote";
-    }
+    const subject = "Kan Cell Repair Quote - " + (device || "Phone Repair") + " - " + issue;
+    emailBtn.href = "mailto:" + EMAIL_TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(message);
   }
 
-  fields.forEach(f => f.addEventListener("input", buildQuote));
-  fields.forEach(f => f.addEventListener("change", buildQuote));
-
+  fields.forEach(f => { f.addEventListener("input",buildQuote); f.addEventListener("change",buildQuote); });
   document.querySelectorAll("[data-issue]").forEach(link => {
-    link.addEventListener("click", () => {
-      document.getElementById("issue").value = link.dataset.issue;
-      buildQuote();
-    });
+    link.addEventListener("click", () => { document.getElementById("issue").value = link.dataset.issue; buildQuote(); });
   });
-
   copyBtn.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(quoteText.value);
-      copyNote.textContent = "Copied! Now paste it into a text or Facebook Messenger.";
-      copyBtn.textContent = "Copied!";
-      setTimeout(() => copyBtn.textContent = "Copy Message", 2200);
-    } catch (e) {
-      quoteText.select();
-      document.execCommand("copy");
-      copyNote.textContent = "Copied! Now paste it into a text or Facebook Messenger.";
-    }
+    try{ await navigator.clipboard.writeText(quoteText.value); }
+    catch(e){ quoteText.select(); document.execCommand("copy"); }
+    copyNote.textContent = "Copied! You can also paste it into Facebook Messenger.";
+    copyBtn.textContent = "Copied!";
+    setTimeout(() => copyBtn.textContent = "Copy Message", 2200);
   });
-
-  textBtn.addEventListener("click", (e) => {
-    if (!/^\d{10,}$/.test(PHONE_SMS)) {
-      e.preventDefault();
-      copyBtn.click();
-    }
-  });
-
   document.getElementById("year").textContent = new Date().getFullYear();
   buildQuote();
 </script>
-
 </body>
 </html>
